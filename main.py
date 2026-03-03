@@ -4,7 +4,7 @@ import joblib
 from flask import Flask, request, render_template , jsonify
 app = Flask(__name__)
 model = joblib.load('Model.joblib')
-df = pd.read_csv('C:/Users/LENOVO/Downloads/Proper/housing.csv')
+df = pd.read_csv('housing.csv')
 @app.route("/api")
 def home():
     lati = df['latitude'].tolist()
