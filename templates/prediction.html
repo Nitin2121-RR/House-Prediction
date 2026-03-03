@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Predict House Price</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<div class="min-h-screen flex items-center justify-center p-4">
+
+    <div class="w-full max-w-3xl bg-white shadow-xl rounded-2xl p-6 md:p-10">
+
+        <h2 class="text-2xl md:text-3xl font-bold mb-8 text-center">
+            Enter Housing Details
+        </h2>
+
+        <form action="/predict" method="POST"
+              class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+            <input type="number" step="any" name="longitude" placeholder="Longitude" class="border p-3 rounded-lg w-full">
+            <input type="number" step="any" name="latitude" placeholder="Latitude" class="border p-3 rounded-lg w-full">
+            <input type="number" name="housing_median_age" placeholder="Housing Median Age" class="border p-3 rounded-lg w-full">
+            <input type="number" name="total_rooms" placeholder="Total Rooms" class="border p-3 rounded-lg w-full">
+            <input type="number" name="total_bedrooms" placeholder="Total Bedrooms" class="border p-3 rounded-lg w-full">
+            <input type="number" name="population" placeholder="Population" class="border p-3 rounded-lg w-full">
+            <input type="number" name="households" placeholder="Households" class="border p-3 rounded-lg w-full">
+            <input type="number" step="any" name="median_income" placeholder="Median Income" class="border p-3 rounded-lg w-full">
+
+            <button type="submit"
+                class="md:col-span-2 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 rounded-xl transition">
+                Predict
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>
